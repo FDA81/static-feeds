@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Naval Aviation Archive</title>
+<id>https://naval-aviation.com/archives.php</id>
+<link href="https://naval-aviation.com/archives.php"/>
+<updated>2026-10-04T12:00:00Z</updated>
+<entry>
+<title>Fokker T.III (1923)</title>
+<link href="https://naval-aviation.com/interwar/netherlands/fokker-t-iii.php"/>
+<id>https://naval-aviation.com/interwar/netherlands/fokker-t-iii.php</id>
+<published>2026-10-04T12:00:00Z</published>
+<updated>2026-10-04T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Macchi M.9 (1918)</title>
+<link href="https://naval-aviation.com/ww1/italy/macchi-m9.php"/>
+<id>https://naval-aviation.com/ww1/italy/macchi-m9.php</id>
+<published>2026-09-13T12:00:00Z</published>
+<updated>2026-09-13T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Curtiss F9C Sparrowhawk (1931)</title>
+<link href="https://naval-aviation.com/ww2/us/Curtiss-F9C-Sparrowhawk.php"/>
+<id>https://naval-aviation.com/ww2/us/Curtiss-F9C-Sparrowhawk.php</id>
+<published>2026-08-05T12:00:00Z</published>
+<updated>2026-08-05T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Akron class Airship Carriers (1931)</title>
+<link href="https://naval-aviation.com/ww2/us/akron-class-airship.php"/>
+<id>https://naval-aviation.com/ww2/us/akron-class-airship.php</id>
+<published>2026-07-30T12:00:00Z</published>
+<updated>2026-07-30T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Marinens Flygväsende (1910-1947)</title>
+<link href="https://naval-aviation.com/ww2/swedish-naval-aviation.php"/>
+<id>https://naval-aviation.com/ww2/swedish-naval-aviation.php</id>
+<published>2026-06-20T12:00:00Z</published>
+<updated>2026-06-20T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Grumman F7F Tigercat (1944)</title>
+<link href="https://naval-aviation.com/ww2/us/grumman-f7f-tigercat.php"/>
+<id>https://naval-aviation.com/ww2/us/grumman-f7f-tigercat.php</id>
+<published>2026-06-10T12:00:00Z</published>
+<updated>2026-06-10T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Nakajima A1N (1929)</title>
+<link href="https://naval-aviation.com/ww2/japan/Nakajima-A1N.php"/>
+<id>https://naval-aviation.com/ww2/japan/Nakajima-A1N.php</id>
+<published>2024-10-08T12:00:00Z</published>
+<updated>2024-10-08T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Sopwith T.1 Cuckoo (1917)</title>
+<link href="https://naval-aviation.com/ww1/uk/sopwith-cuckoo.php"/>
+<id>https://naval-aviation.com/ww1/uk/sopwith-cuckoo.php</id>
+<published>2024-09-29T12:00:00Z</published>
+<updated>2024-09-29T12:00:00Z</updated>
+</entry>
+<entry>
+<title>CANT 18 (1923)</title>
+<link href="https://naval-aviation.com/ww2/italy/cant-18.php"/>
+<id>https://naval-aviation.com/ww2/italy/cant-18.php</id>
+<published>2024-09-19T12:00:00Z</published>
+<updated>2024-09-19T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Martin T3M (1926)</title>
+<link href="https://naval-aviation.com/ww2/us/martin-T3M.php"/>
+<id>https://naval-aviation.com/ww2/us/martin-T3M.php</id>
+<published>2024-09-08T12:00:00Z</published>
+<updated>2024-09-08T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Latécoère 298 (1936)</title>
+<link href="https://naval-aviation.com/ww2/france/latecoere-298.php"/>
+<id>https://naval-aviation.com/ww2/france/latecoere-298.php</id>
+<published>2024-08-29T12:00:00Z</published>
+<updated>2024-08-29T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Chyetverikov MDR-6 (1939)</title>
+<link href="https://naval-aviation.com/ww2/ussr/Chyetverikov-MDR-6.php"/>
+<id>https://naval-aviation.com/ww2/ussr/Chyetverikov-MDR-6.php</id>
+<published>2024-08-17T12:00:00Z</published>
+<updated>2024-08-17T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Fairey Firefly (1941)</title>
+<link href="https://naval-aviation.com/ww2/uk/fairey-firefly.php"/>
+<id>https://naval-aviation.com/ww2/uk/fairey-firefly.php</id>
+<published>2024-08-06T12:00:00Z</published>
+<updated>2024-08-06T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Kawanishi H6K Mavis (1936)</title>
+<link href="https://naval-aviation.com/ww2/japan/Kawanishi-H6K-Mavis.php"/>
+<id>https://naval-aviation.com/ww2/japan/Kawanishi-H6K-Mavis.php</id>
+<published>2024-07-28T12:00:00Z</published>
+<updated>2024-07-28T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Blohm &amp; Voss 138 (1940)</title>
+<link href="https://naval-aviation.com/ww2/germany/blohm-voss-138.php"/>
+<id>https://naval-aviation.com/ww2/germany/blohm-voss-138.php</id>
+<published>2024-07-16T12:00:00Z</published>
+<updated>2024-07-16T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Vought VE-7 (1917)</title>
+<link href="https://naval-aviation.com/ww1/usa/vought-ve7.php"/>
+<id>https://naval-aviation.com/ww1/usa/vought-ve7.php</id>
+<published>2024-07-05T12:00:00Z</published>
+<updated>2024-07-05T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Lublin R.XIII (1931)</title>
+<link href="https://naval-aviation.com/ww2/poland/Lublin_R-XIII.php"/>
+<id>https://naval-aviation.com/ww2/poland/Lublin_R-XIII.php</id>
+<published>2024-06-20T12:00:00Z</published>
+<updated>2024-06-20T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Fairey Barracuda (1942)</title>
+<link href="https://naval-aviation.com/ww2/uk/fairey-barracuda.php"/>
+<id>https://naval-aviation.com/ww2/uk/fairey-barracuda.php</id>
+<published>2024-06-11T12:00:00Z</published>
+<updated>2024-06-11T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Kawanishi E15K Shiun (1941)</title>
+<link href="https://naval-aviation.com/ww2/japan/Kawanishi-E15K-Shiun.php"/>
+<id>https://naval-aviation.com/ww2/japan/Kawanishi-E15K-Shiun.php</id>
+<published>2024-05-31T12:00:00Z</published>
+<updated>2024-05-31T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Arado 196 (1937)</title>
+<link href="https://naval-aviation.com/ww2/germany/arado-196.php"/>
+<id>https://naval-aviation.com/ww2/germany/arado-196.php</id>
+<published>2024-05-21T12:00:00Z</published>
+<updated>2024-05-21T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Aichi E13A Reisu “Jake”</title>
+<link href="https://naval-aviation.com/ww2/japan/aichi-e13a-jake.php"/>
+<id>https://naval-aviation.com/ww2/japan/aichi-e13a-jake.php</id>
+<published>2024-04-21T12:00:00Z</published>
+<updated>2024-04-21T12:00:00Z</updated>
+</entry>
+<entry>
+<title>Consolidated PBY Catalina (1936)</title>
+<link href="https://naval-aviation.com/ww2/us/consolidated-pby-catalina.php"/>
+<id>https://naval-aviation.com/ww2/us/consolidated-pby-catalina.php</id>
+<published>2021-01-05T12:00:00Z</published>
+<updated>2021-01-05T12:00:00Z</updated>
+</entry>
+</feed>

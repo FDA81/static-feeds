@@ -1,0 +1,24 @@
+name: updates-pipeline
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate update feeds
+        run: python3 generate_updates.py --out .
+      - name: Commit changes
+        run: |
+          git config user.name "updates-bot"
+          git config user.email "updates@localhost"
+          git add updates-tanks.atom updates-naval.atom updates-plane.atom updates-state.json live-tanks.atom
+          git diff --cached --quiet || git commit -m "Update encyclopedia update feeds"
+          git push

@@ -1,0 +1,30 @@
+name: rest-probe
+on:
+  push:
+    paths: ['.github/workflows/rest-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe WP REST endpoints
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+          {
+            echo "probe $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            for s in tanks-encyclopedia.com naval-encyclopedia.com plane-encyclopedia.com; do
+              code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 -A "$UA" "https://$s/wp-json/wp/v2/posts?per_page=1&orderby=modified&order=desc")
+              echo "$s wp-json -> $code"
+            done
+          } > probe-results.txt
+          cat probe-results.txt
+      - name: Commit results
+        run: |
+          git config user.name "probe-bot"
+          git config user.email "probe@localhost"
+          git add probe-results.txt
+          git diff --cached --quiet || git commit -m "REST probe results"
+          git push

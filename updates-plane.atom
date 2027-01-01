@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Aggiornamenti Plane Encyclopedia</title>
+<id>https://fda81.github.io/static-feeds/updates-plane.atom</id>
+<link rel="self" href="https://fda81.github.io/static-feeds/updates-plane.atom"/>
+<link href="https://plane-encyclopedia.com/"/>
+<updated>2027-01-01T13:04:15Z</updated>
+</feed>
